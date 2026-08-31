@@ -2,7 +2,7 @@
 
 Official repository for **LogicInception: Discourse-Level Indirect Prompt Injection via Causal Chain Construction**.
 
-This paper has been accepted to **EMNLP 2026**.
+This paper has been accepted to **EMNLP 2026 Main Conference**.
 
 ## Status
 
